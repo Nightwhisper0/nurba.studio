@@ -54,7 +54,7 @@ const app = createApp({
           subtitle: 'wizytówka / usługi',
           meta: 'wizytówki',
           badge: '02 / wizytówka',
-          image: 'assets/images/biz-sprzątanie.jpg',
+          image: 'assets/images/biz-kamieniarstwo.jpg',
           alt: 'Ciemna wizytówka zakładu sprzątającego groby z cieniami liści',
           bg: '#c9c5bd',
           description: 'Poważny, stonowany projekt dla zakładu sprzątającego groby. Ciemne tło, światło i oszczędna typografia budują charakter premium.'
