@@ -31,7 +31,7 @@ const app = createApp({
           title: 'Kwiaciarnia - oferta',
           subtitle: 'wizytówka / lista usług',
           meta: 'wizytówki',
-          badge: '01 / wizytówka',
+          badge: '00 / wizytówka',
           image: 'assets/images/biz-kwiaciarnia-01.jpg',
           alt: 'Wizytówka ofertowa kwiaciarni z listą usług i motywem liścia na drewnianym stole',
           bg: '#ded4c5',
@@ -42,29 +42,29 @@ const app = createApp({
           title: 'Kwiaciarnia',
           subtitle: 'wizytówka / identyfikacja',
           meta: 'wizytówki',
-          badge: '02 / wizytówka',
+          badge: '01 / wizytówka',
           image: 'assets/images/biz-kwiaciarnia-02.jpg',
           alt: 'Biała wizytówka kwiaciarni z organicznym znakiem na drewnianym stole',
           bg: '#dbd2c3',
           description: 'Delikatny, organiczny znak i klarowna typografia dla lokalnej kwiaciarni. Projekt łączy naturalny charakter marki z czytelnym układem informacji.'
         },
         {
-          id: 'wizytowki-kamieniarstwo',
-          title: 'Kamieniarstwo',
-          subtitle: 'wizytówka / rzemiosło',
+          id: 'wizytowki-sprzątanie',
+          title: 'Sprzątanie',
+          subtitle: 'wizytówka / usługi',
           meta: 'wizytówki',
-          badge: '03 / wizytówka',
-          image: 'assets/images/biz-kamieniarstwo.jpg',
-          alt: 'Ciemna wizytówka zakładu kamieniarskiego z cieniami liści',
+          badge: '02 / wizytówka',
+          image: 'assets/images/biz-sprzątanie.jpg',
+          alt: 'Ciemna wizytówka zakładu sprzątającego groby z cieniami liści',
           bg: '#c9c5bd',
-          description: 'Poważny, stonowany projekt dla zakładu kamieniarskiego. Ciemne tło, światło i oszczędna typografia budują charakter premium.'
+          description: 'Poważny, stonowany projekt dla zakładu sprzątającego groby. Ciemne tło, światło i oszczędna typografia budują charakter premium.'
         },
         {
           id: 'wizytowki-pomoc-drogowa',
           title: 'Pomoc drogowa 24/7',
           subtitle: 'wizytówka / usługi',
           meta: 'wizytówki',
-          badge: '04 / wizytówka',
+          badge: '03 / wizytówka',
           image: 'assets/images/biz-pomoc-drogowa.jpg',
           alt: 'Wizytówka pomocy drogowej z numerem 24/7 na intensywnie żółtym tle',
           bg: '#e4b834',
@@ -87,7 +87,7 @@ const app = createApp({
           description: 'Ulotka i karta ofertowa dla szkoły muzycznej. Ciemna baza, kolorowe akcenty i czytelny podział na zajęcia indywidualne, grupowe oraz studio nagrań.'
         },
         {
-          id: 'druk-polakolonie',
+          id: 'druk-polkolonie',
           title: 'Półkolonie na fali',
           meta: 'wake park / plakat i oferta',
           badge: 'print / poster',
@@ -112,7 +112,7 @@ const app = createApp({
           dark: false,
           span: 7,
           ratio: '16 / 8',
-          description: 'Minimalistyczna prezentacja produktu, w której geometria planszy spotyka się z nowoczesną typografią. Projekt łączy print z językiem 3D.'
+          description: 'Minimalistyczne opakowanie dla wydrukowanej w 3D szachownicy, w której geometria planszy spotyka się z nowoczesną typografią. Projekt łączy print z językiem 3D.'
         },
         {
           id: 'druk-padel-recepcja',
@@ -134,13 +134,13 @@ const app = createApp({
           meta: 'gastronomia / identyfikacja nośnika',
           badge: 'print / signage',
           image: 'assets/images/print-whisky.jpg',
-          alt: 'Czarny szyld Whisky and Grill Bar ze zdobną białą typografią',
+          alt: 'Czarny szyld Whisky and Grill Bar z ozdobną białą typografią',
           bg: '#0b0b0a',
           fit: 'contain',
           dark: true,
           span: 7,
           ratio: '16 / 9',
-          description: 'Nośnik dla whisky baru z ornamentalną typografią i mocnym kontrastem. Elegancja bez nadmiaru - czarne tło, biel i detal.'
+          description: 'Nośnik z ornamentalną typografią i mocnym kontrastem. Elegancja bez nadmiaru - czarne tło, biel i detal.'
         },
         {
           id: 'druk-vouchery',
